@@ -1,7 +1,3 @@
 # Global code owner
-* @mnriem @KSchlobohm
+* @localden
 
-# Community catalog files — explicit ownership for when global ownership expands
-/extensions/catalog.community.json @mnriem @KSchlobohm
-/integrations/catalog.community.json @mnriem @KSchlobohm
-/presets/catalog.community.json @mnriem @KSchlobohm
